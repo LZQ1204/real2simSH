@@ -26,8 +26,8 @@ DIFF_DIR="$REPO_DIR/DiffusionLight"
 DATASET="${1:-drawer1}"
 # 可选：第二参=输入目录；第三参=输出根目录
 # IN_DIR="${2:-$REPO_DIR/dataset/$DATASET/dl_input}"
-IN_DIR="${2:-$REPO_DIR/dataset/light/input}"
-OUT_DIR="${3:-$REPO_DIR/dataset/light/output}"
+IN_DIR="${2:-$REPO_DIR/light/input}"
+OUT_DIR="${3:-$REPO_DIR/light/output}"
 # OUT_DIR="${3:-$REPO_DIR/dataset/$DATASET}"
 
 # ===== 日志工具 =====
